@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Klartext-HTTP ist ausschließlich für den Android-eigenen Verbindungstest
+    (generate_204) erlaubt. Nur so lassen sich Anmeldeseiten (Captive Portals)
+    zuverlässig erkennen. Alle anderen Ziele bleiben auf HTTPS beschränkt.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">connectivitycheck.gstatic.com</domain>
+    </domain-config>
+</network-security-config>
